@@ -7,27 +7,27 @@ export default function ProjectsSection({
   projectImages: string[];
 }) {
   const PROJECTS = [
-    {
-      title: "Personal Portfolio v1",
-      slug: "personal-portfolio-v1",
-      category: "WEB_APP :: PERSONAL PORTFOLIO",
-      year: "2025",
-      description:
-        "A modern developer portfolio showcasing projects, skills, and professional experience. Built with a performance-focused architecture, smooth animations, responsive layouts, and integrated backend services for content management and deployment automation.",
-      stack: [
-        "Vite",
-        "React",
-        "TypeScript",
-        "Supabase",
-        "Tailwind CSS",
-        "GSAP",
-        "Vercel",
-        "Git",
-      ],
-      image: projectImages[0],
-      github: "https://github.com/e-gors/portfolio-v2",
-      demo: "https://portfolio-v2-six-wheat.vercel.app/",
-    },
+    // {
+    //   title: "Personal Portfolio v1",
+    //   slug: "personal-portfolio-v1",
+    //   category: "WEB_APP :: PERSONAL PORTFOLIO",
+    //   year: "2025",
+    //   description:
+    //     "A modern developer portfolio showcasing projects, skills, and professional experience. Built with a performance-focused architecture, smooth animations, responsive layouts, and integrated backend services for content management and deployment automation.",
+    //   stack: [
+    //     "Vite",
+    //     "React",
+    //     "TypeScript",
+    //     "Supabase",
+    //     "Tailwind CSS",
+    //     "GSAP",
+    //     "Vercel",
+    //     "Git",
+    //   ],
+    //   image: projectImages[0],
+    //   github: "https://github.com/e-gors/portfolio-v2",
+    //   demo: "https://portfolio-v2-six-wheat.vercel.app/",
+    // },
     // {
     //   title: "Lumiere",
     //   slug: "lumiere",
