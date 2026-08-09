@@ -85,9 +85,9 @@ export default function ProjectsSection({
       demo: "https://manila-fame-feast.netlify.app/",
     },
     {
-      title: "Personal Portfolio v2",
-      slug: "personal-portfolio-v2",
-      category: "WEB_APP :: PERSONAL PORTFOLIO v2",
+      title: "Personal Portfolio v1",
+      slug: "personal-portfolio-v1",
+      category: "WEB_APP :: PERSONAL PORTFOLIO v1",
       year: "2026",
       description:
         "A modern developer portfolio showcasing projects, skills, and professional experience. Built with a performance-focused architecture, smooth animations, responsive layouts, and integrated backend services for content management and deployment automation.",
@@ -107,9 +107,9 @@ export default function ProjectsSection({
       demo: "#",
     },
     {
-      title: "Personal Portfolio v3",
-      slug: "personal-portfolio-v3",
-      category: "WEB_APP :: PERSONAL PORTFOLIO v3",
+      title: "Personal Portfolio v2",
+      slug: "personal-portfolio-v2",
+      category: "WEB_APP :: PERSONAL PORTFOLIO v2",
       year: "2026",
       description:
         "A modern developer portfolio showcasing projects, skills, and professional experience. Built with a performance-focused architecture, smooth animations, responsive layouts, and integrated backend services for content management and deployment automation.",
@@ -126,7 +126,7 @@ export default function ProjectsSection({
       ],
       image: projectImages[5],
       github: "https://github.com/e-gors/portfolio-v3",
-      demo: "https://eg-portfolio-v3.netlify.app/portfolio",
+      demo: "navigate.to('/portfolio')",
     },
   ];
 
