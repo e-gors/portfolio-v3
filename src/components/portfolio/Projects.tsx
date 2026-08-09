@@ -71,7 +71,7 @@ const PROJECTS = [
   },
   {
     num: "03",
-    title: "Portfolio v2",
+    title: "Portfolio v1",
     type: "Personal Portfolio",
     year: "2025",
     desc: "A previous portfolio iteration that focused on personal branding, project storytelling, and deployment best practices. It shipped with rich animations, mobile-first design, and Git-based version control.",
