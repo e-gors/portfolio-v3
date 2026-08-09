@@ -10,8 +10,8 @@ import PersonalPortfolio1 from "../assets/projects/Portfolio-v1.png";
 import PersonalPortfolio2 from "../assets/projects/Portfolio-v2.png";
 import PersonalPortfolio3 from "../assets/projects/Portfolio-v3.png";
 import ManilaFame from "../assets/projects/Manila-fame.png";
-// import Lumiere from "../assets/projects/Lumiere.png";
-// import LumiereAdmin from "../assets/projects/Lumiere-admin.png";
+import Lumiere from "../assets/projects/Lumiere.png";
+import LumiereAdmin from "../assets/projects/Lumiere-admin.png";
 
 const HERO_IMAGE =
   "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80";
@@ -19,8 +19,8 @@ const SKILLS_IMAGE =
   "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80";
 const PROJECT_IMAGES = [
   PersonalPortfolio1,
-  // Lumiere,
-  // LumiereAdmin,
+  Lumiere,
+  LumiereAdmin,
   ManilaFame,
   PersonalPortfolio2,
   PersonalPortfolio3,
