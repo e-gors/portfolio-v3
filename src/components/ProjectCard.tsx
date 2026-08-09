@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink, Minus, Square, X } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
+import { getDemoUrl } from "@/utils";
 
 type Project = {
   title: string;
@@ -81,7 +82,7 @@ export default function ProjectCard({
               <FaGithub className="w-3.5 h-3.5" /> SOURCE
             </motion.a>
             <motion.a
-              href={project.demo}
+              href={getDemoUrl(project.demo)}
               target="_blank"
               rel="noopener noreferrer"
               initial={{ x: 20, opacity: 0 }}
