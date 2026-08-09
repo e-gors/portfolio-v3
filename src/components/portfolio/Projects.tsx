@@ -5,7 +5,7 @@ import { FaGithub } from "react-icons/fa";
 const PROJECTS = [
   {
     num: "01",
-    title: "Portfolio v3",
+    title: "Portfolio",
     type: "Personal Portfolio",
     year: "2026",
     desc: "A polished developer portfolio built with Vite, React, TypeScript, and Tailwind CSS, deployed with Netlify and Vercel. It showcases interactive project cards, skill ecosystem visualization, and responsive UI motion.",
@@ -59,7 +59,7 @@ const PROJECTS = [
   //   link: "",
   // },
   {
-    num: "04",
+    num: "02",
     title: "Manila Fame",
     type: "Web App · Community",
     year: "2024",
@@ -70,7 +70,7 @@ const PROJECTS = [
     link: "https://manila-fame-feast.netlify.app/",
   },
   {
-    num: "05",
+    num: "03",
     title: "Portfolio v2",
     type: "Personal Portfolio",
     year: "2025",
@@ -88,17 +88,17 @@ const PROJECTS = [
     accentLine: "bg-amber-500",
     link: "",
   },
-  {
-    num: "06",
-    title: "Portfolio v1",
-    type: "Personal Portfolio",
-    year: "2025",
-    desc: "An early portfolio project that established the foundation for later versions, focusing on clean UI, project highlights, and an approachable developer story.",
-    stack: ["Vite", "React", "TypeScript", "Supabase", "Tailwind CSS", "Git"],
-    gradient: "from-rose-500/8 via-transparent to-transparent",
-    accentLine: "bg-rose-500",
-    link: "https://portfolio-v2-six-wheat.vercel.app/",
-  },
+  // {
+  //   num: "06",
+  //   title: "Portfolio v1",
+  //   type: "Personal Portfolio",
+  //   year: "2025",
+  //   desc: "An early portfolio project that established the foundation for later versions, focusing on clean UI, project highlights, and an approachable developer story.",
+  //   stack: ["Vite", "React", "TypeScript", "Supabase", "Tailwind CSS", "Git"],
+  //   gradient: "from-rose-500/8 via-transparent to-transparent",
+  //   accentLine: "bg-rose-500",
+  //   link: "https://portfolio-v2-six-wheat.vercel.app/",
+  // },
 ];
 
 export default function PortfolioProjects() {
