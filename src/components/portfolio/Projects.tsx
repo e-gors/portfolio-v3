@@ -67,7 +67,7 @@ const PROJECTS = [
     stack: ["Vite", "React", "TypeScript", "Tailwind CSS", "Netlify", "Git"],
     gradient: "from-cyan-500/8 via-transparent to-transparent",
     accentLine: "bg-cyan-500",
-    link: "https://manila-fame.netlify.app/",
+    link: "https://manila-fame-feast.netlify.app/",
   },
   {
     num: "05",
