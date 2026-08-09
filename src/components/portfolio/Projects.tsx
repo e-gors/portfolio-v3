@@ -86,7 +86,7 @@ const PROJECTS = [
     ],
     gradient: "from-amber-500/8 via-transparent to-transparent",
     accentLine: "bg-amber-500",
-    link: "https://eg-portfolio-v3.netlify.app/portfolio",
+    link: "",
   },
   {
     num: "06",
