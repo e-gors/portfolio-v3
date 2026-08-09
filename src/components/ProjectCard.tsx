@@ -1,8 +1,9 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ExternalLink, Minus, Square, X } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
-import { getDemoUrl } from "@/utils";
+import { getDemoUrl, isExternalLink } from "@/utils";
 
 type Project = {
   title: string;
@@ -15,6 +16,8 @@ type Project = {
   github: string;
   demo: string;
 };
+
+const MotionLink = motion(Link);
 
 export default function ProjectCard({
   project,
@@ -81,17 +84,29 @@ export default function ProjectCard({
             >
               <FaGithub className="w-3.5 h-3.5" /> SOURCE
             </motion.a>
-            <motion.a
-              href={getDemoUrl(project.demo)}
-              target="_blank"
-              rel="noopener noreferrer"
-              initial={{ x: 20, opacity: 0 }}
-              animate={hovered ? { x: 0, opacity: 1 } : { x: 20, opacity: 0 }}
-              transition={{ duration: 0.3 }}
-              className="px-4 py-2 bg-primary text-primary-foreground rounded-lg font-mono text-xs hover:bg-primary/90 transition-colors flex items-center gap-2"
-            >
-              DEMO <ExternalLink className="w-3.5 h-3.5" />
-            </motion.a>
+            {isExternalLink(project.demo) ? (
+              <motion.a
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ x: 20, opacity: 0 }}
+                animate={hovered ? { x: 0, opacity: 1 } : { x: 20, opacity: 0 }}
+                transition={{ duration: 0.3 }}
+                className="px-4 py-2 bg-primary text-primary-foreground rounded-lg font-mono text-xs hover:bg-primary/90 transition-colors flex items-center gap-2"
+              >
+                DEMO <ExternalLink className="w-3.5 h-3.5" />
+              </motion.a>
+            ) : (
+              <MotionLink
+                to={getDemoUrl(project.demo)}
+                initial={{ x: 20, opacity: 0 }}
+                animate={hovered ? { x: 0, opacity: 1 } : { x: 20, opacity: 0 }}
+                transition={{ duration: 0.3 }}
+                className="px-4 py-2 bg-primary text-primary-foreground rounded-lg font-mono text-xs hover:bg-primary/90 transition-colors flex items-center gap-2"
+              >
+                DEMO <ExternalLink className="w-3.5 h-3.5" />
+              </MotionLink>
+            )}
           </div>
         </div>
 

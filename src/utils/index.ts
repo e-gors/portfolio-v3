@@ -13,3 +13,13 @@ export const getDemoUrl = (demo: string) => {
 
   return demo;
 };
+
+// Check if a given URL is an external link (i.e., not part of the same origin as the current page).
+export const isExternalLink = (url: string) => {
+  try {
+    const parsedUrl = new URL(url);
+    return parsedUrl.origin !== window.location.origin;
+  } catch (e) {
+    return false;
+  }
+};
